@@ -1,0 +1,1 @@
+vercel.json tells Vercel: "If someone visits the main homepage, don't show a 404—silently send them straight to our API code instead."
